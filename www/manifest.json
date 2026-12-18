@@ -1,0 +1,11 @@
+{
+  "name": "বৈঠকখানা",
+  "short_name": "বৈঠকখানা",
+  "description": "ইসলামিক পাঠক্রম, ফ্ল্যাশকার্ড, বই, নামাজের সময় ও দূরদর্শন — অনলাইন ও অফলাইনে।",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#065f46",
+  "orientation": "portrait-primary",
+  "icons": []
+}
